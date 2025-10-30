@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+  padding: 2rem;
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+article header {
+  border-bottom: 2px solid #ddd;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+}
+
+h1 {
+  color: #222;
+  font-size: 2rem;
+  margin-bottom: 0.3rem;
+}
+
+.post-meta {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.post-meta time {
+  font-style: italic;
+}
+
+img {
+  width: 100%;
+  max-width: 700px;
+  display: block;
+  margin: 1rem auto;
+  border: 3px solid #eee;
+  border-radius: 8px;
+}
+
+h2,
+h3 {
+  color: #444;
+  margin-top: 1.5rem;
+}
+
+p {
+  margin-bottom: 1rem;
+  text-align: justify;
+}
+
+ul,
+ol {
+  margin: 1rem 0 1rem 2rem;
+}
+
+section#comments {
+  margin-top: 2rem;
+  border-top: 2px solid #ddd;
+  padding-top: 1rem;
+}
+
+section#comments h2 {
+  margin-bottom: 1rem;
+}
+
+.comment {
+  margin-bottom: 1rem;
+  padding: 0.8rem;
+  background: #f0f0f0;
+  border-radius: 6px;
+}
+
+.comment-author {
+  font-weight: bold;
+  color: #333;
+}
+
+.comment time {
+  color: #666;
+  font-size: 0.85rem;
+  margin-left: 5px;
+}
+
+footer {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: #777;
+}
